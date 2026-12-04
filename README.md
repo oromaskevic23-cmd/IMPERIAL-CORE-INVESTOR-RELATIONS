@@ -41,6 +41,9 @@ Status reflects public project documentation reviewed 4 December 2026, not an in
 - [Development roadmap](ROADMAP.md) — proposed milestones and acceptance gates.
 - [Strategic partnerships](PARTNERSHIPS.md) — inquiry process and commercial boundaries.
 - [Media brief](MEDIA.md) — accurate, reusable public positioning.
+- [Press kit](media/PRESS-KIT.md) — founder biography, project descriptions and evidence-backed story angles.
+- [Technical fact sheet](media/FACT-SHEET.md) — dated, scoped public engineering results.
+- [Public identity pack](PUBLIC-IDENTITY.md) — approved-scope profile copy for future publication.
 
 ## Strategic partnerships
 
@@ -48,4 +51,4 @@ Areas of potential mutual interest include enterprise integration, research and 
 
 No partnership, signed customer, institutional endorsement, valuation or financing commitment is implied. No company registration or capitalization is asserted by this hub.
 
-**Version 0.1 · 2026-12-04**
+**Version 0.2 · 2026-12-04**
