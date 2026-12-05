@@ -34,6 +34,18 @@ This informational hub is a starting point for technical and commercial due dili
 
 Status reflects public project documentation reviewed 4 December 2026, not an independent audit or a claim about unpublished engineering.
 
+## Investor information package — draft for owner review
+
+| Document | Purpose |
+| --- | --- |
+| [Investment brief](investors/INVESTMENT-BRIEF.md) | Thesis, portfolio and investment readiness |
+| [Commercial strategy](investors/COMMERCIAL-STRATEGY.md) | Buyer hypotheses, pilot validation and commercial evidence |
+| [Financial framework](investors/FINANCIAL-FRAMEWORK.md) | Financial definitions, evidence and valuation methodology |
+| [Due diligence](investors/DUE-DILIGENCE.md) | Evidence request matrix and controlled access |
+| [Risk register](investors/RISK-REGISTER.md) | Open diligence risks and closure criteria |
+
+These documents contain proposed processes and hypotheses. No fundraising terms, valuation or confirmed commercial traction are asserted.
+
 ## Due diligence
 
 - [Evidence register](EVIDENCE.md) — public sources, scope and limitations.
@@ -51,4 +63,4 @@ Areas of potential mutual interest include enterprise integration, research and 
 
 No partnership, signed customer, institutional endorsement, valuation or financing commitment is implied. No company registration or capitalization is asserted by this hub.
 
-**Version 0.2 · 2026-12-04**
+**Version 0.3 draft · 2026-12-05**
