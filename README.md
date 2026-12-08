@@ -10,7 +10,7 @@ Independent AI-native ecosystem · Enterprise engineering · Governed intelligen
 
 **Alexander Romaskevich — Founder, Owner & CEO**
 
-[Corporate website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/) · [Public project catalog](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/)
+[Corporate website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) · [Founder website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/) · [Public project catalog](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/)
 
 [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core) · [Founder on Hugging Face](https://huggingface.co/RomaskevicH) · [Attribution and rights](AUTHORS.md)
 
